@@ -14,6 +14,8 @@ class BasePage{
     async getText(locator){
         await locator.waitFor({state:'visible'});
         return(await locator.innerText()).trim();
-    }
+    }  
+
+
 }
 module.exports = { BasePage };

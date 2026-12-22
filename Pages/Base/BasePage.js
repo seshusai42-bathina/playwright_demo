@@ -17,7 +17,5 @@ class BasePage{
     }  
 
 
-
-    fyfugiuhug
 }
 module.exports = { BasePage };
